@@ -1,0 +1,5 @@
+pandas
+matplotlib
+textblob
+scikit-learn
+wordcloud
